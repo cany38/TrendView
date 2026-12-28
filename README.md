@@ -10,7 +10,7 @@ TrendView is a desktop and Android charting app for live and historical markets,
 - [Linux: TrendView-linux-x64.deb](https://github.com/cany38/TrendView/releases/latest/download/TrendView-linux-x64.deb)
 - [Linux: TrendView-linux-x64.tar.gz](https://github.com/cany38/TrendView/releases/latest/download/TrendView-linux-x64.tar.gz)
 
-Download the file for your platform and keep it anywhere you like. No installer is needed for the Windows portable app. The macOS build is universal (Apple Silicon and Intel).
+Download the file for your platform and keep it anywhere you like. No installer is needed for the Windows portable app; a setup file and an MSI are on the [release page](https://github.com/cany38/TrendView/releases/latest) if you prefer one. The macOS build is universal (Apple Silicon and Intel). It is not notarized by Apple, so the first time open it with right click, then Open.
 
 ## Screenshots
 
@@ -20,13 +20,13 @@ Download the file for your platform and keep it anywhere you like. No installer 
 
 ![Multi chart workspace](screenshots/multi-chart.png)
 
-Add your own screenshots with these filenames to update this page.
-
 ## Highlights
 
 - Candlestick and alternative chart types, live prices, drawing tools, alerts, and multi-chart layouts.
 - Historical crypto, BIST, global equity, forex, and metals data cached locally.
-- Technical indicators and a Rust strategy backtester with detailed trades and risk controls.
+- More than 200 indicators, profiles and patterns, and a Rust strategy backtester with detailed trades and risk controls.
+- Funding rate and liquidation heatmap for BTC, ETH and SOL, from Binance, Bybit, OKX, Hyperliquid and MEXC.
+- Brings over TradingView watchlists (exported .txt files) and drawings (copy and paste).
 - Custom Python indicators and strategies. Read [STRATEGIES.md](STRATEGIES.md) for the guide and examples.
 
 ## License
