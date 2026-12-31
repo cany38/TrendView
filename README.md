@@ -1,14 +1,17 @@
-# TrendView
+# <img src="assets/logo.png" width="36" height="36" align="absmiddle" alt=""> TrendView
 
 TrendView is a desktop and Android charting app for live and historical markets, technical indicators, and local strategy backtests.
 
 ## Download
 
-- [Windows: TrendView.exe](https://github.com/cany38/TrendView/releases/latest/download/TrendView.exe)
-- [Android: TrendView-mobile.apk](https://github.com/cany38/TrendView/releases/latest/download/TrendView-mobile.apk)
-- [macOS: TrendView-macos-universal.dmg](https://github.com/cany38/TrendView/releases/latest/download/TrendView-macos-universal.dmg)
-- [Linux: TrendView-linux-x64.deb](https://github.com/cany38/TrendView/releases/latest/download/TrendView-linux-x64.deb)
-- [Linux: TrendView-linux-x64.tar.gz](https://github.com/cany38/TrendView/releases/latest/download/TrendView-linux-x64.tar.gz)
+<p>
+  <a href="https://github.com/cany38/TrendView/releases/latest/download/TrendView.exe"><img src="assets/windows.svg" height="44" alt="Download TrendView for Windows (.exe)" /></a>
+  <a href="https://github.com/cany38/TrendView/releases/latest/download/TrendView-mobile.apk"><img src="assets/android.svg" height="44" alt="Download TrendView for Android (.apk)" /></a>
+  <a href="https://github.com/cany38/TrendView/releases/latest/download/TrendView-macos-universal.dmg"><img src="assets/macos.svg" height="44" alt="Download TrendView for macOS (.dmg)" /></a>
+  <br />
+  <a href="https://github.com/cany38/TrendView/releases/latest/download/TrendView-linux-x64.deb"><img src="assets/linux-deb.svg" height="44" alt="Download TrendView for Linux x64 (.deb)" /></a>
+  <a href="https://github.com/cany38/TrendView/releases/latest/download/TrendView-linux-x64.tar.gz"><img src="assets/linux-tar.svg" height="44" alt="Download TrendView for Linux x64 (.tar.gz)" /></a>
+</p>
 
 Download the file for your platform and keep it anywhere you like. No installer is needed for the Windows portable app; a setup file and an MSI are on the [release page](https://github.com/cany38/TrendView/releases/latest) if you prefer one. The macOS build is universal (Apple Silicon and Intel). It is not notarized by Apple, so the first time open it with right click, then Open.
 
